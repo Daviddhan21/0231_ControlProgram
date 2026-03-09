@@ -1,14 +1,11 @@
 #include <iostream>
 using namespace std;
 
-
-
-string Status_lulus(float r){
-    if (r >= 60)
-        return "Lolos";
-    else
-        return "Gagal";
+float Rata_rata(float a, float b){
+    return (a + b) / 2;
 }
+
+
 
 int main(){
     float nilBI, nilMT, rerata;
